@@ -1,0 +1,37 @@
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: blog
+    label: Blog Posts
+    type: collection
+    path: src/content/blog
+
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+
+      - name: description
+        label: Description
+        type: string
+        required: true
+
+      - name: pubDate
+        label: Publish Date
+        type: date
+        required: true
+
+      - name: updatedDate
+        label: Updated Date
+        type: date
+
+      - name: heroImage
+        label: Hero Image
+        type: image
+
+      - name: body
+        label: Content
+        type: rich-text
